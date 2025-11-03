@@ -731,7 +731,7 @@
     "zod": "^3.25.76"
   },
   "dependencies": {
-    "@types/marked": "^5.0.2",
+    "@types/marked": "^6.0.0",
     "d3-force": "^3.0.0",
     "d3-selection": "^3.0.0",
     "highlight.js": "^11.11.1",
